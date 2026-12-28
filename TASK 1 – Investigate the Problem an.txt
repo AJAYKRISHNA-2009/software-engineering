@@ -1,0 +1,110 @@
+TASK 1 – Investigate the Problem and Define Delivery Outcomes
+Assignment Submission – Ready to Use
+Project: Indutch Composite Intelligence
+Organization: Indutch Composite Technology, Tamil Nadu
+Domain: Artificial Intelligence, Software Engineering and Composite Manufacturing
+1. Executive Summary
+The objective of this project is to investigate challenges in composite manufacturing and identify opportunities to improve manufacturing efficiency, product quality, defect detection and production monitoring using artificial intelligence and software technologies.
+
+The project focuses on understanding wind turbine blade manufacturing, vacuum-assisted resin infusion, curing processes and quality inspection. Based on the investigation, an AI-assisted software solution will be proposed.
+2. Problem Statement
+Composite manufacturing involves several interconnected processes, including raw material preparation, fibre placement, resin infusion, curing and quality inspection.
+
+Manufacturing defects, process variations and insufficient monitoring can affect product quality, production efficiency and operational costs.
+
+There is an opportunity to develop an intelligent software platform that can support manufacturing teams through process data analysis, defect identification and production insights.
+3. Problem Investigation
+The following areas will be investigated:
+Area	Investigation
+Raw materials	Fibre and resin quality
+Manufacturing	Composite blade production
+Resin infusion	Vacuum-assisted resin infusion process
+Curing	Temperature and curing-time variations
+Quality inspection	Defect identification
+Production	Process monitoring and efficiency
+AI opportunities	Predictive analytics and defect detection
+4. Root Cause Analysis
+Potential contributing factors to investigate:
+1. Variations in resin distribution.
+2. Improper vacuum conditions.
+3. Temperature variations during curing.
+4. Fibre placement inconsistencies.
+5. Manufacturing process deviations.
+6. Limitations in conventional inspection methods.
+7. Lack of integrated production data analysis.
+These are investigation hypotheses, not confirmed problems at the company.
+5. Stakeholder Analysis
+Stakeholder	Role
+Manufacturing engineers	Monitor production processes
+Quality engineers	Inspect composite products
+Production managers	Manage manufacturing operations
+Research and development team	Improve manufacturing methods
+Maintenance engineers	Maintain equipment
+Company management	Evaluate productivity and quality
+6. Existing Solutions and Limitations
+Existing industrial approaches may include:
+- Manual quality inspection.
+- Temperature and pressure monitoring.
+- Vacuum monitoring systems.
+- Non-destructive testing (NDT).
+- Manufacturing execution systems (MES).
+- Statistical process control (SPC).
+Potential limitations to investigate include disconnected data sources, delayed identification of process deviations and limited predictive capabilities.
+7. Proposed Solution
+Indutch Composite Intelligence
+
+An AI-assisted manufacturing intelligence platform designed to support composite manufacturing through:
+Proposed system workflow
+Manufacturing Data Collection
+
+Temperature, pressure, vacuum, resin infusion and production data
+
+Data Processing and Analysis
+
+AI Intelligence Engine
+
+Anomaly detection, predictive analysis and quality insights
+
+Manufacturing Intelligence Dashboard
+
+Monitoring, alerts, reports and decision support
+
+
+8. Expected Delivery Outcomes
+No.	Deliverable	Expected result
+1	Industry research	Understanding composite manufacturing
+2	Problem analysis	Identified and documented challenges
+3	Technical architecture	Proposed system architecture
+4	Data model	Manufacturing data structure
+5	Software prototype	Functional demonstration
+6	AI module	Initial analytical capabilities
+7	Testing report	Verified prototype performance
+8	Final documentation	Complete technical report
+9. Key Performance Indicators (KPIs)
+The following are proposed evaluation metrics. Targets must be finalized after understanding actual company requirements and obtaining baseline data.
+KPI	Measurement
+Data completeness	Percentage of required data captured
+Monitoring reliability	Availability of monitoring functions
+Anomaly detection	Precision, recall and F1-score
+Prediction performance	MAE or RMSE
+Dashboard performance	Response time
+Reporting	Accuracy and completeness of reports
+10. Research Questions
+1. How does vacuum pressure influence resin infusion quality?
+2. Which process parameters have the greatest influence on composite blade quality?
+3. How can AI identify abnormal manufacturing conditions?
+4. Can machine learning predict potential manufacturing defects?
+5. How can manufacturing data improve quality inspection and production efficiency?
+11. Project Timeline
+Proposed 12-week schedule
+Phase	Duration	Outcome
+Industry research	Weeks 1–2	Research report
+Problem investigation	Weeks 3–4	Problem definition
+System architecture	Weeks 5–6	Technical blueprint
+Software development	Weeks 7–9	Prototype
+AI integration	Week 10	Initial AI module
+Testing and documentation	Weeks 11–12	Final demonstration
+12. Conclusion
+Indutch Composite Intelligence aims to explore how artificial intelligence and software engineering can support composite manufacturing operations. By investigating manufacturing processes, identifying real operational challenges and developing a validated prototype, the project seeks to provide a practical foundation for intelligent manufacturing.
+
+The proposed solution will be refined based on actual industry requirements, available manufacturing data and feedback from technical experts.
